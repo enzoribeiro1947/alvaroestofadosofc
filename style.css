@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f5f2;
+    color: #333;
+    font-family: "Playfair Display", serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #4b2d1f;
+    color: white;
+}
+
+header h1 {
+    font-family: "Cinzel", serif;
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+header h2 {
+    font-family: "Cinzel", serif;
+    font-size: 38px;
+    margin: 40px 0 20px;
+}
+
+header p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 22px;
+}
+
+.logo {
+    width: 220px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 50%;
+    background: white;
+    padding: 10px;
+}
+
+main {
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+main h2 {
+    font-family: "Cinzel", serif;
+    font-size: 42px;
+    margin: 50px 0 30px;
+    color: #4b2d1f;
+}
+
+img {
+    width: 360px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 12px;
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+
+img:hover {
+    transform: scale(1.04);
+}
+
+ul {
+    list-style: none;
+    margin-top: 30px;
+}
+
+li {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+footer {
+    background: #4b2d1f;
+    color: white;
+    text-align: left;
+    padding: 30px;
+    margin-top: 60px;
+}
